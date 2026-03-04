@@ -15,7 +15,8 @@ const Home = () => {
         {/* Left side - Text content */}
         <div ref={contentRef} className={styles.content}>
           <h1 className={styles.heading}>
-            Hi, I'm <span className={styles.name}>John Doe</span>
+            Hi, I'm <span className={styles.name}>michaela masresha</span>
+        
           </h1>
           <h2 className={styles.subtitle}>
             Full Stack Developer
